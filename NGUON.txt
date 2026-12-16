@@ -1,0 +1,86 @@
+Nội dung biên tập từ cổng thông tin Trường Đại học Sư phạm Hà Nội 2
+https://hpu2.edu.vn/ (số ngành theo mục Tuyển sinh 2026)
+https://hpu2.edu.vn/vi-VN/gioi-thieu
+https://hpu2.edu.vn/vi-VN/lich-su-truyen-thong
+https://hpu2.edu.vn/vi-VN/co-so-vat-chat
+https://hpu2.edu.vn/vi-VN/tin-tuc
+
+Ảnh HPU2 dùng cho bài thực hành
+logo.png  https://hpu2.edu.vn/templates/themes/portal01/layout/images/logo/footer-logo-70x70.png
+truong.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/NhaA1.HPU2.jpg
+sinhvien.webp  https://hpu2.edu.vn/templates/themes/portal01/layout/hpu2/themes/ts22.jpg
+khuonvien.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/ktx.hpu2.jpg
+hoitruong.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/HT_14.8_2.jpg
+giangduong.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/HPU2.A1.03.jpg
+thuvien.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/thuvien.hpu2.jpg
+thethao.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/Gioi-thieu-truong/san_van_dong_1.JPG
+kytucxa.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/70224071_2985535038155474_1560518621166305280_o.jpg
+taphuan.webp  https://hpu2.edu.vn/media/ps_cms_articles/20261215/a_179739128020261216102120000000.jpg
+stem.webp  https://hpu2.edu.vn/media/ps_cms_articles/20261210/a_179687320620261210102646000000.jpg
+hoaphuong.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/12(1).jpg
+bieutuong.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/hpu2.abcd(1).jpg
+
+Tham khảo giao diện
+https://hpu2.edu.vn/
+https://hnue.edu.vn/dao-tao
+https://usth.edu.vn/
+https://www.tdtu.edu.vn/
+
+Be Vietnam Pro (Google Fonts) và Font Awesome Free 6.7.2. Giấy phép kèm theo trong thư mục fonts.
+
+Ảnh bổ sung
+san_khau.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/a3(14).jpg
+khai_mac.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/a4(15).jpg
+monash.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/k3(11).jpg
+ky_ket.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/k2(12).jpg
+ban_doc.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/d6.png
+dien_gia.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/d3(2).png
+stem_edu.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/q1(8).jpg
+hoat_dong.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/p3(5).jpg
+phieng_den.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/p4(4).jpg
+lop_hoc.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/sp4.jpg
+tinh_nguyen.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/t3(12).jpg
+doan_hoi.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/t6(11).jpg
+du_hoc.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/q1(9).jpg
+doanh_nghiep.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/k2(13).jpg
+phong_van.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/k4(10).jpg
+hoi_thao.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/hh7.jpg
+ai.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/hh5.jpg
+giai_nhi.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/a1(22).jpg
+bai_giang.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/t3(15).jpg
+hoa_vang.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/hpu2.A4(1).jpg
+vuon_cay.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/vcts.hpu2.JPG
+hoc_nhom.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/Gioi-thieu-truong/thu_vien_2.jpg
+phong_may.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/Gioi-thieu-truong/Thu_vien_1.jpg
+san_truong.webp  https://tuyensinh.hpu2.edu.vn/public/uploads/thanhpv/ChonHPU2/Hpu2_checkin.jpg
+doi_ngu.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/HT_A1.JPG
+nha_a4.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/HPU2.A4(2).JPG
+khu_abcd.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/HPU2.ABCD.jpg
+giang_duong_e.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/Gioi-thieu-truong/giang_duong_e.jpg
+nha_a2.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/Gioi-thieu-truong/HPU2.A2.jpg
+nha_a3.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/HPU2.A3.jpg
+noi_tru.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/69418531_2985538154821829_4382339588069261312_o.jpg
+hanh_lang.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/74601319_3216775255031450_4414980570719715328_n%20(1).jpg
+nha_thi_dau.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/Gioi-thieu-truong/nha_thi_dau.JPG
+bong_ban.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/bong_ban.jpg
+quoc_phong.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/TTGDQP.jpg
+trung_tam.webp  https://quanly.hpu2.edu.vn/center_data/hpu2.edu.vn/ps_cms_articles/image/co-so-vat-chat/HPU2.TTGDQP.jpg
+
+Nguồn tham khảo bổ sung cho nội dung biên soạn
+https://hpu2.edu.vn/vi-VN/dai-hoc-chinh-quy
+https://hpu2.edu.vn/vi-VN/thac-si
+https://hpu2.edu.vn/vi-VN/tien-si
+https://hnue.edu.vn/
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/tap-huan-su-dung-lms-xay-dung-hoc-lieu-so-thiet-ke-bai-giang-so-va-su-dung-ai-co-trach-nhiem?mID=307
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/truong-dai-hoc-su-pham-ha-noi-2-gianh-giai-nhi-tai-hoi-thi-tim-hieu-phap-luat-ve-phong-chong-ma-tuy-khu-vuc-mien-bac-nam-2026
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/khai-mac-hoi-thi-tim-hieu-phap-luat-ve-phong-chong-ma-tuy-danh-cho-hoc-sinh-sinh-vien-khu-vuc-mien-bac-nam-2026
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/sinh-vien-hpu2-rong-mo-co-hoi-nhan-hoc-bong-toan-phan-va-cam-ket-viec-lam-tai-dai-loan-trung-quoc
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/sinh-vien-khoa-tieng-trung-quoc-tu-tin-chinh-phuc-cac-nha-tuyen-dung-lon-tai-ngay-hoi-phong-van-thuc-tap
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/hoi-thao-tap-huan-su-pham-thong-minh-chuyen-doi-so-va-ung-dung-tri-tue-nhan-tao-trong-dao-tao-giao-vien
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/truong-dai-hoc-su-pham-ha-noi-2-ky-bien-ban-ghi-nho-hop-tac-voi-khoa-giao-duc-dai-hoc-monash
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/hoi-nghi-ban-doc-nam-2026-phat-trien-van-hoa-doc-trong-ky-nguyen-so-xay-dung-xa-hoi-hoc-tap
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/truong-dhsp-ha-noi-2-to-chuc-kham-suc-khoe-dau-khoa-cho-tan-sinh-vien-k52
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/tin-tuc/vien-nghien-cuu-khoa-hoc-va-ung-dung-truong-dhsp-ha-noi-2-ky-ket-hop-tac-voi-cong-ty-co-phan-universal-stem-education-mo-rong-mang-luoi-dao-tao-nhan-luc-trien-khai-giao-duc-stem-theo-dinh-huong-quoc-te
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/hoat-dong-cac-don-vi/truong-dhsp-ha-noi-2-lan-toa-tinh-than-phuc-vu-cong-dong-qua-hanh-trinh-thien-nguyen-vi-hoc-sinh-vung-cao?mID=307
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/hoat-dong-cac-don-vi/thao-go-nut-that-ky-thuat-dua-giao-duc-stem-thuc-chat-vao-truong-thcs?mID=307
+https://hpu2.edu.vn/vi-VN/hpu2-bai-viet/hoat-dong-doan-hoi/tuoi-tre-hpu2-ra-quan-tong-ve-sinh-moi-truong-chao-don-nam-hoc-moi?mID=307
